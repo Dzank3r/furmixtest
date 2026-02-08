@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Furmix | Skontaktuj się z nami</title>
+    <meta name="description" content="Skontaktuj się z Furmix. Szybka wycena i profesjonalne doradztwo.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a365d',
+                        secondary: '#2563eb',
+                        accent: '#f59e0b',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 bg-white flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html">
+                        <img class="h-12 w-auto" src="assets/logo.png" alt="Furmix Logo">
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition">Strona Główna</a>
+                    <a href="o-nas.html" class="text-gray-600 hover:text-primary transition">O Nas</a>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-600 hover:text-primary transition flex items-center py-2">
+                            Oferta
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-48 hidden group-hover:block z-50">
+                            <div class="bg-white rounded-md shadow-lg py-1 border-t-2 border-primary">
+                                <a href="uslugi/maczki-miesne.html"
+                                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mączki Zwierzęce</a>
+                                <a href="uslugi/oleje.html"
+                                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Oleje i Tłuszcze</a>
+                                <a href="uslugi/mrozonki.html"
+                                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mrożonki i Surowce
+                                    Świeże</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="kontakt.html"
+                        class="text-primary font-semibold hover:text-secondary transition">Kontakt</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="kontakt.html"
+                        class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-800 transition shadow-lg transform hover:scale-105">
+                        Darmowa Wycena
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button outline-none">
+                        <svg class="w-6 h-6 text-gray-500 hover:text-primary" fill="none" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden mobile-menu md:hidden bg-white border-t">
+            <ul>
+                <li><a href="index.html" class="block text-sm px-2 py-4 hover:bg-blue-50 transition duration-300">Strona
+                        Główna</a></li>
+                <li><a href="o-nas.html" class="block text-sm px-2 py-4 hover:bg-blue-50 transition duration-300">O
+                        Nas</a></li>
+                <li class="border-t border-gray-100"><span
+                        class="block text-sm px-2 py-4 font-semibold text-gray-500">Oferta:</span></li>
+                <li><a href="uslugi/maczki-miesne.html"
+                        class="block text-sm px-4 py-2 hover:bg-blue-50 transition duration-300 pl-6">Mączki
+                        Zwierzęce</a></li>
+                <li><a href="uslugi/oleje.html"
+                        class="block text-sm px-4 py-2 hover:bg-blue-50 transition duration-300 pl-6">Oleje i Tłuszcze
+                        Zwierzęce</a></li>
+                <li><a href="uslugi/mrozonki.html"
+                        class="block text-sm px-4 py-2 hover:bg-blue-50 transition duration-300 pl-6">Mrożonki i Surowce
+                        Świeże</a></li>
+                <li><a href="kontakt.html"
+                        class="block text-sm px-2 py-4 text-white bg-primary font-semibold">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gray-900 text-white pt-32 pb-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">Skontaktuj się z nami</h1>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto">Jesteśmy do Twojej dyspozycji. Zapytaj o wycenę lub umów
+                się na spotkanie.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+            <!-- Contact Info -->
+            <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                <h2 class="text-2xl font-bold text-primary mb-6">Dane Kontaktowe</h2>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white">
+                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Telefon</h3>
+                            <p class="mt-1 text-gray-600"><a href="tel:+48795507192"
+                                    class="hover:text-primary transition font-bold">+48 795 507 192</a> - Marcin
+                                Jaworski</p>
+                            <p class="mt-1 text-gray-600"><a href="mailto:r.kubiak@ggrw.pl"
+                                    class="hover:text-primary transition">r.kubiak@ggrw.pl</a> - Roksana Krawczyk
+                                (Sprzedaż)</p>
+                            <p class="mt-1 text-gray-600"><a href="mailto:m.dykcik@ggpf.pl"
+                                    class="hover:text-primary transition">m.dykcik@ggpf.pl</a> - Surowce i Mrożonki</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white">
+                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Email</h3>
+                            <p class="mt-1 text-gray-600"><a href="mailto:kontakt@furmix.pl"
+                                    class="hover:text-primary transition">kontakt@furmix.pl</a></p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white">
+                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                    </path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Adres</h3>
+                            <p class="mt-1 text-gray-600">Biały Dwór 16A<br>63-720 Koźmin Wielkopolski</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">Napisz do nas</h2>
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Imię i Nazwisko</label>
+                        <input type="text" name="name" id="name"
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-primary focus:border-primary"
+                            placeholder="Jan Kowalski" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                        <input type="email" name="email" id="email"
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-primary focus:border-primary"
+                            placeholder="jan@przyklad.pl" required>
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-700">Telefon</label>
+                        <input type="tel" name="phone" id="phone"
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-primary focus:border-primary"
+                            placeholder="+48 ...">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Wiadomość</label>
+                        <textarea name="message" id="message" rows="4"
+                            class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-primary focus:border-primary"
+                            placeholder="W czym możemy pomóc?" required></textarea>
+                    </div>
+                    <div>
+                        <button type="submit"
+                            class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-bold text-white bg-accent hover:bg-yellow-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent transition">
+                            Wyślij Wiadomość
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-1">
+                <img src="assets/logo.png" alt="Logo" class="h-10 mb-4 brightness-0 invert">
+                <p class="text-sm">Twoje zaufane źródło surowców dla przemysłu paszowego w Europie.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Nawigacja</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-white transition">Strona Główna</a></li>
+                    <li><a href="o-nas.html" class="hover:text-white transition">O Nas</a></li>
+                    <li><a href="oferta.html" class="hover:text-white transition">Oferta</a></li>
+                    <li><a href="kontakt.html" class="hover:text-white transition">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Oferta</h4>
+                <ul class="space-y-2">
+                    <li><a href="uslugi/maczki-miesne.html" class="hover:text-white transition">Mączki Zwierzęce</a>
+                    </li>
+                    <li><a href="uslugi/oleje.html" class="hover:text-white transition">Oleje i Tłuszcze</a>
+                    </li>
+                    <li><a href="uslugi/mrozonki.html" class="hover:text-white transition">Mrożonki i Surowce Świeże</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Kontakt</h4>
+                <p class="mb-2 flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                    kontakt@furmix.pl
+                </p>
+                <p class="mb-2 flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                        </path>
+                    </svg>
+                    +48 795 507 192
+                </p>
+                <p class="text-sm mt-4">NIP: 621-181-13-88<br>Biały Dwór 16A, 63-720 Koźmin Wielkopolski</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-gray-800 text-sm text-center">
+            &copy; 2025 FURMIX. Wszelkie prawa zastrzeżone.
+        </div>
+    </footer>
+    <script>
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+        btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+    </script>
+</body>
+
+</html>

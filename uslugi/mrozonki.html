@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mrożonki i Surowce Świeże - Furmix</title>
+    <meta name="description"
+        content="Profesjonalna mroźnia i surowce świeże dla producentów karm. Przechowywanie, logistyka, mieszanki.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a365d',
+                        secondary: '#2563eb',
+                        accent: '#f59e0b',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 bg-white flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="../index.html">
+                        <img class="h-12 w-auto" src="../assets/logo.png" alt="Furmix Logo">
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="../index.html" class="text-gray-600 hover:text-primary transition">Strona Główna</a>
+                    <a href="../o-nas.html" class="text-gray-600 hover:text-primary transition">O Nas</a>
+                    <div class="relative group">
+                        <a href="#"
+                            class="text-primary font-semibold hover:text-secondary transition flex items-center py-2">
+                            Oferta
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-48 hidden group-hover:block z-50">
+                            <div class="bg-white rounded-md shadow-lg py-1 border-t-2 border-primary">
+                                <a href="maczki-miesne.html"
+                                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mączki Zwierzęce</a>
+                                <a href="oleje.html"
+                                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Oleje i Tłuszcze</a>
+                                <a href="mrozonki.html"
+                                    class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 font-bold bg-gray-50">Mrożonki
+                                    i Surowce Świeże</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="../kontakt.html" class="text-gray-600 hover:text-primary transition">Kontakt</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="../kontakt.html"
+                        class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-800 transition shadow-lg transform hover:scale-105">
+                        Darmowa Wycena
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button outline-none">
+                        <svg class="w-6 h-6 text-gray-500 hover:text-primary" fill="none" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden mobile-menu md:hidden bg-white border-t">
+            <ul>
+                <li><a href="../index.html"
+                        class="block text-sm px-2 py-4 hover:bg-blue-50 transition duration-300">Strona Główna</a></li>
+                <li><a href="../o-nas.html" class="block text-sm px-2 py-4 hover:bg-blue-50 transition duration-300">O
+                        Nas</a></li>
+                <li class="border-t border-gray-100"><span
+                        class="block text-sm px-2 py-4 font-semibold text-gray-500">Oferta:</span></li>
+                <li><a href="maczki-miesne.html"
+                        class="block text-sm px-4 py-2 hover:bg-blue-50 transition duration-300 pl-6">Mączki
+                        Zwierzęce</a></li>
+                <li><a href="oleje.html"
+                        class="block text-sm px-4 py-2 hover:bg-blue-50 transition duration-300 pl-6">Oleje i Tłuszcze
+                        Zwierzęce</a></li>
+                <li><a href="mrozonki.html"
+                        class="block text-sm px-4 py-2 hover:bg-blue-50 transition duration-300 pl-6">Mrożonki i Surowce
+                        Świeże</a></li>
+                <li><a href="../kontakt.html"
+                        class="block text-sm px-2 py-4 hover:bg-blue-50 transition duration-300">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="relative h-96 bg-gray-900 flex items-center justify-center text-center">
+        <img src="../assets/service-mrozonki.jpg" alt="Mrożonki i Surowce Świeże"
+            class="absolute inset-0 w-full h-full object-cover opacity-40">
+        <div class="relative z-10 max-w-4xl mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Mrożonki i Surowce Świeże</h1>
+            <p class="text-xl text-gray-200">Kompleksowa logistyka, magazynowanie i przygotowanie surowca.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="mb-16 text-center max-w-3xl mx-auto">
+                <p class="text-lg text-gray-600">
+                    Dysponujemy jedną z największych mroźni w regionie. Zapewniamy ciągłość łańcucha dostaw,
+                    bezpieczeństwo sanitarne i pełną elastyczność w przygotowaniu mieszanek.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Storage -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary">
+                    <div class="text-primary mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Przechowywanie w Mroźni</h3>
+                    <p class="text-gray-600 text-sm mb-4">Kupuj surowiec w sezonie, zużywaj cały rok. Magazynujemy towar
+                        w profesjonalnych warunkach, gwarantując zero strat jakościowych.</p>
+                    <ul class="text-sm space-y-2 text-gray-700">
+                        <li>• Stała, monitorowana temperatura</li>
+                        <li>• Możliwość magazynowania własnego surowca</li>
+                        <li>• Logistyka "na już" - odbiór w 24h</li>
+                    </ul>
+                </div>
+
+                <!-- Mixes -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-secondary">
+                    <div class="text-secondary mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Gotowe Mieszanki</h3>
+                    <p class="text-gray-600 text-sm mb-4">Oszczędź czas i zleć nam przygotowanie surowca. Tworzymy
+                        mieszanki mięsne według Twojej lub autorskiej receptury.</p>
+                    <ul class="text-sm space-y-2 text-gray-700">
+                        <li>• Powtarzalność składu</li>
+                        <li>• Skalowalność od 100kg do pełnych aut</li>
+                        <li>• Idealne do testów nowych produktów</li>
+                    </ul>
+                </div>
+
+                <!-- Slaughterhouse -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-accent">
+                    <div class="text-accent mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Obsługa Ubojni</h3>
+                    <p class="text-gray-600 text-sm mb-4">Kompleksowy odbiór i zagospodarowanie odpadów rzeźnych.
+                        Zmieniamy odpady w wartościowy surowiec.</p>
+                    <ul class="text-sm space-y-2 text-gray-700">
+                        <li>• Bezpieczeństwo sanitarne</li>
+                        <li>• Pełna dokumentacja</li>
+                        <li>• Przejrzyste rozliczenia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-16 text-center">
+                <a href="../kontakt.html"
+                    class="bg-primary text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-blue-800 transition">Sprawdź
+                    Dostępność Magazynową</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-1">
+                <img src="../assets/logo.png" alt="Logo" class="h-10 mb-4 brightness-0 invert">
+                <p class="text-sm">Twoje zaufane źródło surowców dla przemysłu paszowego w Europie.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Nawigacja</h4>
+                <ul class="space-y-2">
+                    <li><a href="../index.html" class="hover:text-white transition">Strona Główna</a></li>
+                    <li><a href="../o-nas.html" class="hover:text-white transition">O Nas</a></li>
+                    <li><a href="../oferta.html" class="hover:text-white transition">Oferta</a></li>
+                    <li><a href="../kontakt.html" class="hover:text-white transition">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Oferta</h4>
+                <ul class="space-y-2">
+                    <li><a href="maczki-miesne.html" class="hover:text-white transition">Mączki Zwierzęce</a></li>
+                    <li><a href="oleje.html" class="hover:text-white transition">Oleje i Tłuszcze</a></li>
+                    <li><a href="mrozonki.html" class="hover:text-white transition">Mrożonki i Surowce Świeże</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Kontakt</h4>
+                <p class="mb-2 flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                    kontakt@furmix.pl
+                </p>
+                <p class="mb-2 flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                        </path>
+                    </svg>
+                    +48 795 507 192
+                </p>
+                <p class="text-sm mt-4">NIP: 621-181-13-88<br>Biały Dwór 16A, 63-720 Koźmin Wielkopolski</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-gray-800 text-sm text-center">
+            &copy; 2025 FURMIX. Wszelkie prawa zastrzeżone.
+        </div>
+    </footer>
+    <script>
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+        btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+    </script>
+</body>
+
+</html>
